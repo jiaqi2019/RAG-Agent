@@ -25,4 +25,7 @@ def retrieve_blog_posts(query: str) -> str:
 
 retriever_tool = retrieve_blog_posts
 
-retriever_tool.invoke({"query": "types of reward hacking"})
+
+if __name__ == "__main__":
+  res = retriever_tool.invoke({"query": "types of reward hacking"})
+  print(res)
