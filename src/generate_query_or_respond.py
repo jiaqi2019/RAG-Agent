@@ -11,7 +11,6 @@ response_model = ChatDeepSeek(
     max_tokens=None,
     timeout=None,
     max_retries=2,
-    api_key="sk-c42177d4f4764fc9b1079402472eb0a4"
 )
 
 
