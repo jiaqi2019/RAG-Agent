@@ -1,5 +1,5 @@
 from langgraph.graph import MessagesState
-from modle import deep_seek_model
+from model.deep_seek import deep_seek_model
 from langchain_core.messages import convert_to_messages
 
 from langchain_core.messages import HumanMessage

@@ -1,7 +1,7 @@
 from langgraph.graph import MessagesState
 from langchain.chat_models import init_chat_model
 from retrival_tool import retriever_tool
-from modle import deep_seek_model
+from model.deep_seek import deep_seek_model
 
 
 def generate_query_or_respond(state: MessagesState):

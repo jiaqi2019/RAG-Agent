@@ -1,6 +1,6 @@
 from pydantic import BaseModel, Field
 from typing import Literal
-from modle import deep_seek_model
+from model.deep_seek import deep_seek_model
 from langgraph.graph import MessagesState
 
 GRADE_PROMPT = (
